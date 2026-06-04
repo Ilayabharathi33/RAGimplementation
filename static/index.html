@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAGbot — AI Document Assistant</title>
+  <meta name="description"
+    content="A premium Retrieval-Augmented Generation (RAG) assistant for indexing and querying PDFs, spreadsheets, and text notes.">
+  <meta name="theme-color" content="#556B2F">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="/css/index.css?v=2">
+</head>
+
+<body>
+  <div id="app">
+    <!-- Main App Grid -->
+    <div class="app-layout">
+      <!-- Sidebar Navigation -->
+      <aside id="sidebar" class="sidebar" role="navigation" aria-label="Main navigation">
+        <div class="sidebar-header">
+          <div class="logo">
+            <img src="https://cdn-icons-png.flaticon.com/512/2068/2068998.png" alt="RAGforME Logo" class="logo-icon-img" style="width: 28px; height: 28px; object-fit: contain;">
+            <span class="logo-text">RAGforME</span>
+          </div>
+        </div>
+
+        <nav class="sidebar-nav">
+          <ul>
+            <li>
+              <a href="#/" class="nav-item active" id="nav-dashboard">
+                <span class="nav-icon" id="icon-dash"></span>
+                <span class="nav-label">Dashboard</span>
+              </a>
+            </li>
+            <li>
+              <a href="#/documents" class="nav-item" id="nav-documents">
+                <span class="nav-icon" id="icon-docs"></span>
+                <span class="nav-label">Documents</span>
+              </a>
+            </li>
+            <li>
+              <a href="#/chat" class="nav-item" id="nav-chat">
+                <span class="nav-icon" id="icon-chat"></span>
+                <span class="nav-label">Chat Room</span>
+              </a>
+            </li>
+            <li>
+              <a href="#/settings" class="nav-item" id="nav-settings">
+                <span class="nav-icon" id="icon-settings"></span>
+                <span class="nav-label">Settings</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="sidebar-footer">
+          <div class="status-badge" id="backend-status">
+            <span class="status-dot"></span>
+            <span class="status-text">Connected</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Dynamic Content -->
+      <main id="main-content" class="main-content" role="main">
+        <!-- Rendered views go here -->
+      </main>
+    </div>
+
+    <!-- Modals -->
+    <div id="modal-container" class="modal-container hidden" role="dialog" aria-modal="true">
+      <div class="modal-content glass-card">
+        <div class="modal-header">
+          <h3 id="modal-title">Modal Title</h3>
+          <button class="modal-close-btn" id="btn-close-modal" aria-label="Close modal">&times;</button>
+        </div>
+        <div class="modal-body" id="modal-body">
+          <!-- Dynamic Modal Content -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div id="toast-container" class="toast-container" aria-live="polite"></div>
+  </div>
+
+  <!-- App Logic Entry -->
+  <script type="module" src="/js/main.js"></script>
+</body>
+
+</html>
